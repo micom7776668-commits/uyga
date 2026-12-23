@@ -1,0 +1,156 @@
+[21/12/2026 12:33] Kodlar: <!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bilim Test Markazi</title>
+  <link rel="stylesheet" href="main.css">
+</head>
+<body>
+  <div class="topline"></div>
+  <main class="app">
+    <header class="header">
+      <div class="brand">
+        <div class="brand-icon">B</div>
+        <div><strong>BILIM</strong><span>TEST MARKAZI</span></div>
+      </div>
+      <div class="header-actions">
+        <div id="headerStatus" class="header-status">Imtihon uchun ro‘yxatdan o‘ting</div>
+        <button id="otherStudentButton" class="other-student-button" type="button">Boshqa o‘quvchi</button>
+        <button id="backButton" class="back-header-button" type="button">← Orqaga</button>
+      </div>
+    </header>
+
+    <section id="registrationScreen" class="screen active">
+      <div class="hero">
+        <span class="eyebrow">BILIMINI SINAB KO‘R</span>
+        <h1>Onlayn test<br><em>platformasi</em></h1>
+        <p>Har bir sinfga mos fanlar va 15 ta savoldan iborat test. Natijani darhol bilib ol.</p>
+      </div>
+
+      <form id="registrationForm" class="card registration-card">
+        <div class="card-heading">
+          <span>01</span>
+          <div><small>O‘QUVCHI MA’LUMOTLARI</small><h2>Ro‘yxatdan o‘tish</h2></div>
+        </div>
+        <div class="form-grid">
+          <label>Ismingiz
+            <input id="firstName" type="text" placeholder="Masalan: Ali" required>
+          </label>
+          <label>Familiyangiz
+            <input id="lastName" type="text" placeholder="Masalan: Valiev" required>
+          </label>
+          <label>Telefon raqam
+            <input id="phone" type="tel" placeholder="+998 90 123 45 67" required>
+          </label>
+          <label>Sinf
+            <select id="grade" required>
+              <option value="" disabled selected>Sinfni tanlang</option>
+               <option value="1-sinf">1-sinf</option>
+              <option value="2-sinf">2-sinf</option>
+              <option value="3-sinf">3-sinf</option>
+              <option value="4-sinf">4-sinf</option>
+              <option value="5-sinf">5-sinf</option>
+              <option value="6-sinf">6-sinf</option>
+              <option value="7-sinf">7-sinf</option>
+              <option value="8-sinf">8-sinf</option>
+              <option value="9-sinf">9-sinf</option>
+              <option value="10-sinf">10-sinf</option>
+              <option value="11-sinf">11-sinf</option>
+            </select>
+          </label>
+        </div>
+        <button class="primary-button" type="submit">DAVOM ETISH <span>→</span></button>
+      </form>
+    </section>
+
+    <section id="subjectScreen" class="screen">
+      <div class="section-heading">
+        <div><span class="eyebrow">FAN TANLANG</span><h1>Qaysi fandan<br><em>test ishlaysiz?</em></h1></div>
+        <div class="student-badge" id="studentBadge"></div>
+      </div>
+      <div id="subjectsGrid" class="subjects-grid"></div>
+[21/12/2026 12:33] Kodlar: 
+
+      <div id="difficultyModal" class="difficulty-modal" aria-hidden="true">
+        <div class="difficulty-dialog">
+          <button id="closeDifficulty" class="difficulty-close" type="button" aria-label="Yopish">×</button>
+          <span class="eyebrow">QIYINLIK DARAJASI</span>
+          <h2 id="difficultySubjectName">Fan nomi</h2>
+          <p>Savollar darajasini tanlang</p>
+          <div class="difficulty-options">
+            <button class="difficulty-card easy" type="button" data-difficulty="easy">
+              <span class="difficulty-icon">●</span>
+              <strong>Oson</strong>
+              <small>Asosiy savollar</small>
+            </button>
+            <button class="difficulty-card medium" type="button" data-difficulty="medium">
+              <span class="difficulty-icon">◆</span>
+              <strong>O‘rtacha</strong>
+              <small>Mustahkam bilim</small>
+            </button>
+            <button class="difficulty-card hard" type="button" data-difficulty="hard">
+              <span class="difficulty-icon">▲</span>
+              <strong>Qiyin</strong>
+              <small>Chuquq tahlil</small>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="testScreen" class="screen">
+      <div class="test-layout">
+        <aside class="test-sidebar">
+          <button id="exitTest" class="back-button" type="button">← Fanlarga qaytish</button>
+          <div class="test-info">
+            <small id="testSubjectLabel">FAN</small>
+            <h2 id="testSubjectName"></h2>
+          </div>
+          <div class="test-progress-card">
+            <span>Progress</span>
+            <strong id="progressText">1 / 15</strong>
+            <div class="progress-track"><div id="progressBar"></div></div>
+          </div>
+        </aside>
+
+        <div class="question-card">
+          <div class="camera-box">
+            <video id="cameraPreview" autoplay muted playsinline></video>
+            <div class="camera-status"><span></span><strong id="cameraStatus">Kamera ulanmoqda</strong></div>
+          </div>
+          <div class="question-top">
+            <span id="questionNumber">1-SAVOL</span>
+            <div class="timer"><span>◷</span><strong id="timer">15:00</strong></div>
+          </div>
+          <h2 id="questionText"></h2>
+          <div id="answersList" class="answers-list"></div>
+          <div class="question-actions">
+            <button id="prevButton" class="secondary-button" type="button">← Oldingi</button>
+            <button id="nextButton" class="primary-button small" type="button">Keyingi →</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="resultScreen" class="screen">
+      <div class="result-card">
+        <div id="resultBadge" class="result-badge">A</div>
+        <span class="eyebrow">TEST TUGADI</span>
+        <h1>Natija</h1>
+        <h2 id="resultName"></h2>
+        <p id="resultSubject"></p>
+        <div class="score-ring"><strong id="scoreText">0/15</strong><span>to‘g‘ri javob</span></div>
+        <div class="result-stats">
+          <div><strong id="correctCount">0</strong><span>To‘g‘ri</span></div>
+          <div><strong id="wrongCount">0</strong><span>Xato</span></div>
+          <div><strong id="percentCount">0%</strong><span>Natija</span></div>
+        </div>
+        <button id="restartButton" class="primary-button" type="button">Boshqa fan tanlash <span>→</span></button>
+        <button id="downloadVideoButton" class="download-video-button" type="button">▶️ Videoni yuklab olish</button>
+      </div>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

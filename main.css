@@ -1,0 +1,120 @@
+[21/12/2026 12:35] Kodlar: @import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Montserrat:wght@700;800&display=swap');
+
+:root { --navy:#17243a; --blue:#4d63e6; --lav:#8e9dff; --soft:#f1f3fb; --line:#dde2ee; --text:#1d293d; --muted:#778198; }
+* { box-sizing:border-box; }
+body { margin:0; min-height:100vh; font-family:"Manrope",sans-serif; color:var(--text); background:linear-gradient(135deg,#f8f9fd 0%,#edf1f8 100%); }
+.topline { height:5px; background:linear-gradient(90deg,var(--blue),#8997ff); }
+.app { max-width:1180px; min-height:calc(100vh - 5px); margin:auto; padding:0 28px 40px; }
+.header { height:88px; display:flex; align-items:center; justify-content:space-between; border-bottom:1px solid var(--line); }
+.brand { display:flex; align-items:center; gap:11px; }
+.brand-icon { width:42px;height:42px;display:grid;place-items:center;border-radius:10px;background:var(--blue);color:white;font:800 22px "Montserrat";box-shadow:0 8px 18px rgba(77,99,230,.25); }
+.brand strong,.brand span { display:block; }
+.brand strong { font:800 17px "Montserrat";letter-spacing:1.5px; }
+.brand span { color:var(--muted);font-size:9px;font-weight:800;letter-spacing:2.2px;margin-top:3px; }
+.header-status { color:var(--muted);font-size:13px;font-weight:700; }
+.screen { display:none; }
+.screen.active { display:block; animation:appear .35s ease; }
+@keyframes appear { from { opacity:0; transform:translateY(8px); } }
+#registrationScreen.active { display:grid; grid-template-columns:.9fr 1fr; gap:70px; align-items:center; min-height:calc(100vh - 133px); }
+.eyebrow { color:var(--blue);font-size:11px;font-weight:800;letter-spacing:2.5px; }
+.hero h1,.section-heading h1 { margin:14px 0 18px;font:800 52px/1.08 "Montserrat";letter-spacing:-2px; }
+.hero h1 em,.section-heading h1 em { color:var(--blue);font-style:normal; }
+.hero p { max-width:440px;color:var(--muted);line-height:1.8; }
+.card { background:white;border:1px solid var(--line);border-radius:16px;box-shadow:0 20px 50px rgba(28,40,76,.08); }
+.registration-card { padding:34px 38px 38px; }
+.card-heading { display:flex;align-items:center;gap:15px;padding-bottom:24px;border-bottom:1px solid var(--line); }
+.card-heading>span { width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:var(--soft);color:var(--blue);font-weight:800; }
+.card-heading small { color:var(--muted);letter-spacing:1.5px;font-size:9px;font-weight:800; }
+.card-heading h2 { margin:3px 0 0;font-size:21px; }
+.form-grid { display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:26px 0; }
+.form-grid label { color:#647087;font-size:12px;font-weight:800; }
+.form-grid input,.form-grid select { width:100%;height:48px;margin-top:8px;border:1px solid var(--line);border-radius:8px;padding:0 13px;color:var(--text);background:white;font:600 14px "Manrope";outline:none; }
+.form-grid input:focus,.form-grid select:focus { border-color:var(--lav);box-shadow:0 0 0 3px rgba(142,157,255,.14); }
+.primary-button { height:52px;border:0;border-radius:8px;padding:0 22px;background:var(--blue);color:white;font:800 12px "Manrope";letter-spacing:.5px;cursor:pointer;box-shadow:0 10px 22px rgba(77,99,230,.18); }
+.primary-button span { float:right;margin-left:28px;font-size:18px; }
+.registration-card>.primary-button { width:100%; }
+.primary-button:hover { background:#4054d1;transform:translateY(-1px); }
+.secondary-button { height:48px;border:1px solid var(--line);border-radius:8px;padding:0 18px;background:white;color:var(--text);font:800 12px "Manrope";cursor:pointer; }
+.section-heading { display:flex;align-items:end;justify-content:space-between;padding:42px 0 25px; }
+.section-heading h1 { margin-bottom:0;font-size:40px; }
+.student-badge { margin-bottom:8px;padding:12px 16px;border:1px solid var(--line);border-radius:9px;background:white;color:var(--muted);font-size:12px;font-weight:700; }
+.subjects-grid { display:grid;grid-template-columns:repeat(5,1fr);gap:12px; }
+.subject-card { min-height:118px;border:1px solid var(--line);border-radius:10px;padding:14px;background:white;cursor:pointer;text-align:left;transition:.2s; }
+[21/12/2026 12:35] Kodlar: 
+.subject-card:hover { transform:translateY(-4px);border-color:var(--lav);box-shadow:0 12px 26px rgba(40,53,100,.09); }
+.subject-card .number { display:block;color:#aab1bf;font-size:10px;font-weight:800; }
+.subject-card .subject-icon { width:38px;height:38px;margin:11px 0 8px;display:grid;place-items:center;border-radius:8px;background:var(--soft);color:var(--blue);font-size:17px; }
+.subject-card strong { display:block;font-size:13px; }
+.subject-card span:last-child { color:var(--muted);font-size:10px; }
+.test-layout { min-height:calc(100vh - 93px);display:grid;grid-template-columns:220px 1fr;gap:34px;padding:38px 0; }
+.test-sidebar { display:flex;flex-direction:column; }
+.back-button { border:0;background:none;color:var(--muted);font:700 12px "Manrope";text-align:left;cursor:pointer;padding:0; }
+.test-info { margin-top:45px; }
+.test-info small { color:var(--blue);font-size:10px;font-weight:800;letter-spacing:1.5px; }
+.test-info h2 { margin:7px 0;font-size:24px; }
+.test-progress-card { margin-top:auto;padding:16px;background:white;border:1px solid var(--line);border-radius:9px; }
+.test-progress-card span { color:var(--muted);font-size:11px; }
+.test-progress-card strong { float:right;font-size:12px; }
+.progress-track { height:5px;margin-top:12px;border-radius:5px;background:var(--soft);overflow:hidden; }
+.progress-track div { height:100%;width:6.66%;border-radius:5px;background:var(--blue);transition:.3s; }
+.question-card { align-self:start;padding:32px 38px 28px;border:1px solid var(--line);border-radius:14px;background:white;box-shadow:0 18px 45px rgba(28,40,76,.07);position:relative; }
+.question-top { display:flex;justify-content:space-between;align-items:center;padding-bottom:22px;border-bottom:1px solid var(--line);padding-right:170px; }
+.question-top>span { color:var(--blue);font-size:10px;font-weight:800;letter-spacing:1.5px; }
+.timer { height:38px;display:flex;align-items:center;gap:7px;padding:0 11px;border-radius:7px;background:var(--soft); }
+.timer span { color:var(--blue); }
+.timer strong { font-size:13px; }
+.question-card h2 { min-height:70px;margin:28px 0 20px;font-size:21px;line-height:1.5; }
+.answers-list { display:grid;grid-template-columns:1fr 1fr;gap:11px; }
+.answer { min-height:58px;border:1px solid var(--line);border-radius:8px;padding:10px 12px;background:white;color:var(--text);display:flex;align-items:center;gap:12px;text-align:left;font:700 13px "Manrope";cursor:pointer; }
+.answer-letter { flex:0 0 34px;height:34px;border-radius:6px;display:grid;place-items:center;background:var(--soft);color:var(--muted); }
+.answer.selected { border-color:var(--blue);background:#f7f8ff;box-shadow:0 0 0 2px rgba(77,99,230,.07); }
+.answer.selected .answer-letter { background:var(--blue);color:white; }
+.question-actions { display:flex;justify-content:space-between;margin-top:24px;padding-top:20px;border-top:1px solid var(--line); }
+.primary-button.small { height:48px; }
+.result-card { width:min(520px,100%);margin:38px auto 0;padding:32px 38px 38px;border:1px solid var(--line);border-radius:14px;background:white;text-align:center;box-shadow:0 18px 45px rgba(28,40,76,.07); }
+.result-badge { width:62px;height:62px;margin:0 auto 12px;display:grid;place-items:center;border-radius:50%;background:var(--blue);color:white;font:800 28px "Montserrat";box-shadow:0 10px 24px rgba(77,99,230,.22); }
+.result-card h1 { margin:8px 0 3px;font:800 34px "Montserrat"; }
+.result-card h2 { margin:5px 0;font-size:17px; }
+.result-card>p { margin:4px 0 18px;color:var(--muted);font-size:13px; }
+.score-ring { width:150px;height:150px;margin:20px auto;display:flex;flex-direction:column;align-items:center;justify-content:center;border:8px solid #edf0ff;border-radius:50%;box-shadow:inset 0 0 0 1px #dfe4ff; }
+.score-ring strong { font:800 28px "Montserrat"; }
+.score-ring span { color:var(--muted);font-size:10px;margin-top:3px; }
+.result-stats { display:grid;grid-template-columns:repeat(3,1fr);margin:16px 0 24px;border-block:1px solid var(--line); }
+.result-stats div { padding:14px 5px; }
+.result-stats div+div { border-left:1px solid var(--line); }
+[21/12/2026 12:35] Kodlar: 
+.result-stats strong,.result-stats span { display:block; }.result-stats strong { font-size:18px; }.result-stats span { color:var(--muted);font-size:10px;margin-top:3px; }
+.result-card>.primary-button { width:100%; }
+.difficulty-modal { position:fixed;z-index:50;inset:0;display:flex;align-items:center;justify-content:center;padding:20px;background:rgba(23,36,58,.44);backdrop-filter:blur(8px);opacity:0;visibility:hidden;transition:.25s; }
+.difficulty-modal.open { opacity:1;visibility:visible; }
+.difficulty-dialog { position:relative;width:min(620px,100%);padding:30px;border:1px solid var(--line);border-radius:16px;background:#fff;text-align:center;box-shadow:0 24px 70px rgba(23,36,58,.22);transform:translateY(12px);transition:.25s; }
+.difficulty-modal.open .difficulty-dialog { transform:translateY(0); }
+.difficulty-close { position:absolute;right:14px;top:10px;width:34px;height:34px;border:0;border-radius:50%;background:var(--soft);color:var(--muted);font-size:22px;cursor:pointer; }
+.difficulty-dialog h2 { margin:8px 0 4px;font:800 28px "Montserrat"; }
+.difficulty-dialog>p { margin:4px 0 22px;color:var(--muted);font-size:13px; }
+.difficulty-options { display:grid;grid-template-columns:repeat(3,1fr);gap:12px; }
+.difficulty-card { min-height:140px;border:1px solid var(--line);border-radius:12px;background:white;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;cursor:pointer;transition:.2s;color:var(--text); }
+.difficulty-card:hover { transform:translateY(-4px);box-shadow:0 12px 28px rgba(40,53,100,.10); }
+.difficulty-icon { width:38px;height:38px;display:grid;place-items:center;border-radius:50%;font-size:12px; }
+.difficulty-card strong { font-size:16px; }.difficulty-card small { color:var(--muted); }
+.difficulty-card.easy .difficulty-icon { background:#dcf8e9;color:#20a66a; }
+.difficulty-card.medium .difficulty-icon { background:#fff1cf;color:#d39119; }
+.difficulty-card.hard .difficulty-icon { background:#ffe0e6;color:#dd526d; }
+.difficulty-card.easy:hover { border-color:#68c99b; }.difficulty-card.medium:hover { border-color:#e8bc65; }.difficulty-card.hard:hover { border-color:#e88da0; }
+.header-actions { display:flex;align-items:center;gap:10px; }
+.other-student-button { display:none;height:38px;border:1px solid var(--line);border-radius:8px;padding:0 12px;background:#fff;color:var(--blue);font:800 11px "Manrope";cursor:pointer; }
+.other-student-button.visible { display:inline-flex;align-items:center;justify-content:center; }
+.other-student-button:hover { border-color:var(--lav);background:#f7f8ff; }
+.back-header-button { display:none;height:38px;border:1px solid var(--line);border-radius:8px;padding:0 12px;background:#fff;color:var(--text);font:800 11px "Manrope";cursor:pointer; }
+.back-header-button.visible { display:inline-flex;align-items:center;justify-content:center; }
+.back-header-button:hover { border-color:var(--lav);background:#f7f8ff; }
+.camera-box { position:absolute;right:18px;top:18px;width:150px;overflow:hidden;border:2px solid #fff;border-radius:10px;background:#101827;box-shadow:0 8px 24px rgba(23,36,58,.18); }
+.camera-box video { width:100%;height:100px;display:block;object-fit:cover;background:#101827;transform:scaleX(-1); }
+.camera-status { height:28px;display:flex;align-items:center;justify-content:center;gap:6px;background:#fff;color:var(--muted);font-size:9px; }
+.camera-status span { width:7px;height:7px;border-radius:50%;background:#f05a6d;box-shadow:0 0 0 3px rgba(240,90,109,.12);animation:pulse 1.2s infinite; }
+.camera-status strong { font-size:9px; }
+@keyframes pulse { 50% { opacity:.45 } }
+@media(max-width:900px){ .subjects-grid{grid-template-columns:repeat(3,1fr)} #registrationScreen.active{grid-template-columns:1fr;gap:25px;padding:35px 0}.hero{text-align:center}.hero p{margin:auto}.registration-card{max-width:600px;width:100%;margin:auto}.test-layout{grid-template-columns:180px 1fr}.answers-list{grid-template-columns:1fr} }
+[21/12/2026 12:35] Kodlar: 
+@media(max-width:650px){ .app{padding:0 14px 28px}.header{height:72px}.header-status{display:none}.hero h1,.section-heading h1{font-size:36px}.hero h1{margin-top:10px}.form-grid{grid-template-columns:1fr}.registration-card{padding:24px 20px}.section-heading{padding-top:28px}.student-badge{display:none}.subjects-grid{grid-template-columns:repeat(2,1fr)}.test-layout{grid-template-columns:1fr;padding:20px 0}.test-sidebar{display:grid;grid-template-columns:1fr auto}.test-info{margin-top:12px}.test-progress-card{grid-column:1/-1;margin-top:14px}.question-card{padding:24px 18px}.question-card h2{min-height:0;font-size:17px}.answer{min-height:54px}.result-card{padding:28px 18px}.subject-card{min-height:105px} }
+@media(max-width:650px){ .difficulty-options{grid-template-columns:1fr}.difficulty-card{min-height:82px}.difficulty-dialog{padding:24px 16px}.difficulty-dialog h2{font-size:22px} }
